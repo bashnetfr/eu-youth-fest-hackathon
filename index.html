@@ -4,19 +4,31 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Biplab Basnet — Aspiring Back-End Developer | EU Youth Fest Hackathon</title>
-  <meta name="description" content="Portfolio and About Me landing page for Biplab Basnet, 10th Grade student at Bright Future School and aspiring back-end developer building with HTML, CSS, JavaScript, and Python.">
+  <meta name="description" content="Portfolio and About Me landing page for Biplab Basnet, 12th Grade student at Sainik Awasiya Mahavidyalaya and aspiring back-end developer building with HTML, CSS, JavaScript, and Python.">
   <meta name="author" content="Biplab Basnet">
   <meta name="robots" content="index, follow">
   
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Biplab Basnet — Aspiring Back-End Developer">
-  <meta property="og:description" content="10th Grade student at Bright Future School exploring web development, Python, and back-end architecture.">
+  <meta property="og:description" content="12th Grade student at Sainik Awasiya Mahavidyalaya exploring web development, Python, and back-end architecture.">
   
   <!-- Fonts & Stylesheet -->
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+
+  <!-- Mandatory Privacy Policy Consent Modal -->
+  <div class="privacy-modal-overlay" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="privacy-modal-card">
+      <h2 id="modalTitle">Privacy Policy & Terms Consent</h2>
+      <p>Before exploring this site, please review and accept our Privacy Policy. We respect your privacy and only process information voluntarily provided through our contact form.</p>
+      <p style="font-size: 0.9rem; color: var(--color-muted);">By clicking <strong>Accept &amp; Continue</strong>, you agree to our <a href="privacy.html" target="_blank">Privacy Policy</a>.</p>
+      <div class="privacy-modal-actions">
+        <button id="acceptPrivacyBtn" class="btn btn-primary">Accept &amp; Continue</button>
+      </div>
+    </div>
+  </div>
 
   <!-- Site Navigation -->
   <header class="site-header">
@@ -26,7 +38,7 @@
       </a>
 
       <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
-        ☰
+        Menu
       </button>
 
       <nav>
@@ -49,7 +61,7 @@
         <div class="hero-content">
           <span class="hero-badge">EU Youth Fest Hackathon 2026</span>
           <h1 class="hero-title">Aspiring Back-End Developer & Web Student</h1>
-          <p class="hero-subtitle">Hi, I'm <strong>Biplab Basnet</strong>. Currently in 10th Grade at Bright Future School, focused on building clean web applications and mastering server-side logic.</p>
+          <p class="hero-subtitle">Hi, I'm <strong>Biplab Basnet</strong>. Currently in 12th Grade at Sainik Awasiya Mahavidyalaya, focused on building clean web applications and mastering server-side logic.</p>
           <p class="hero-bio-preview">I enjoy solving logical problems, working with HTML, CSS, JavaScript, and Python, and collaborating on digital projects.</p>
           
           <div class="hero-actions">
@@ -58,18 +70,11 @@
           </div>
         </div>
 
-        <!-- Profile Photo / Headshot Drop-In Placeholder -->
+        <!-- Profile Photo -->
         <div class="hero-avatar">
-          <!-- DROP HEADSHOT HERE: Replace SVG avatar graphic with <img src="headshot.jpg" alt="Biplab Basnet Headshot" class="headshot-img"> -->
-          <div class="avatar-container">
-            <div class="avatar-graphic">
-              <svg width="140" height="140" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Biplab Basnet Profile Avatar Placeholder">
-                <circle cx="50" cy="50" r="48" fill="#EAE5D9" stroke="#2E5339" stroke-width="2"/>
-                <circle cx="50" cy="38" r="18" fill="#2E5339"/>
-                <path d="M22 82C22 66.536 34.536 54 50 54C65.464 54 78 66.536 78 82" fill="#2E5339"/>
-              </svg>
-            </div>
-            <span class="avatar-label">📷 Swap Image Here (`headshot.jpg`)</span>
+          <div class="profile-photo-wrapper">
+            <img src="profile.jpg" alt="Biplab Basnet Profile Photo" class="profile-photo" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&auto=format&fit=crop&q=80';">
+            <p class="profile-photo-note">Biplab Basnet &mdash; Profile Photo</p>
           </div>
         </div>
       </div>
@@ -86,41 +91,41 @@
 
         <div class="about-grid">
           <div class="about-text">
-            <p>I am a passionate 10th Grade student at <strong>Bright Future School</strong> with a deep interest in back-end programming and computer science.</p>
-            <p>My tech journey began with web development fundamentals through hands-on practice in HTML, CSS, and JavaScript. As I progressed, I discovered my genuine interest lies in what powers websites behind the scenes: server logic, APIs, and data structure.</p>
+            <p>I am a passionate 12th Grade student at <strong>Sainik Awasiya Mahavidyalaya</strong> with a deep interest in back-end programming and computer science.</p>
+            <p>My tech journey began with web development fundamentals through hands-on practice in HTML, CSS, and JavaScript. As I progressed, I discovered my genuine interest lies in what powers websites behind the scenes: server logic, APIs, and data structures.</p>
             <p>Whether building responsive front-end layouts or learning Python scripts, I bring dedication, curiosity, and a drive to build practical software.</p>
           </div>
 
           <div class="quick-facts">
             <div class="card fact-item">
-              <div class="fact-icon">🎓</div>
+              <span class="fact-label">Education</span>
               <div class="fact-content">
-                <h4>Education</h4>
-                <p>10th Grade (Current), Bright Future School</p>
+                <h4>12th Grade Student</h4>
+                <p>Sainik Awasiya Mahavidyalaya (Current)</p>
               </div>
             </div>
 
             <div class="card fact-item">
-              <div class="fact-icon">💻</div>
+              <span class="fact-label">Primary Focus</span>
               <div class="fact-content">
-                <h4>Primary Focus</h4>
-                <p>Back-End Development, Python & Web Fundamentals</p>
+                <h4>Back-End Development</h4>
+                <p>Python, JavaScript & Web Architecture</p>
               </div>
             </div>
 
             <div class="card fact-item">
-              <div class="fact-icon">📍</div>
+              <span class="fact-label">Location</span>
               <div class="fact-content">
-                <h4>Location</h4>
-                <p>Sanothimi, Bhaktapur, Nepal</p>
+                <h4>Sallaghari, Bhaktapur</h4>
+                <p>Bhaktapur, Nepal</p>
               </div>
             </div>
 
             <div class="card fact-item">
-              <div class="fact-icon">🎯</div>
+              <span class="fact-label">Goal</span>
               <div class="fact-content">
-                <h4>Goal</h4>
-                <p>Build scalable back-end systems and join collaborative teams</p>
+                <h4>System Architecture</h4>
+                <p>Build scalable back-end systems & join collaborative teams</p>
               </div>
             </div>
           </div>
@@ -142,7 +147,7 @@
             <div class="skill-pill"></div>
             <div>
               <h3>HTML5</h3>
-              <p style="font-size: 0.85rem; color: var(--color-muted);">Semantic & accessible layout</p>
+              <p style="font-size: 0.85rem; color: var(--color-muted);">Semantic &amp; accessible layout</p>
             </div>
           </div>
 
@@ -150,7 +155,7 @@
             <div class="skill-pill"></div>
             <div>
               <h3>CSS3</h3>
-              <p style="font-size: 0.85rem; color: var(--color-muted);">Custom styling & flexbox/grid</p>
+              <p style="font-size: 0.85rem; color: var(--color-muted);">Custom styling &amp; flexbox/grid</p>
             </div>
           </div>
 
@@ -158,7 +163,7 @@
             <div class="skill-pill"></div>
             <div>
               <h3>JavaScript</h3>
-              <p style="font-size: 0.85rem; color: var(--color-muted);">DOM manipulation & interactive logic</p>
+              <p style="font-size: 0.85rem; color: var(--color-muted);">DOM manipulation &amp; interactive logic</p>
             </div>
           </div>
 
@@ -166,7 +171,7 @@
             <div class="skill-pill"></div>
             <div>
               <h3>Python</h3>
-              <p style="font-size: 0.85rem; color: var(--color-muted);">Scripting & back-end logic</p>
+              <p style="font-size: 0.85rem; color: var(--color-muted);">Scripting &amp; back-end logic</p>
             </div>
           </div>
 
@@ -181,8 +186,8 @@
           <div class="skill-card">
             <div class="skill-pill"></div>
             <div>
-              <h3>Git & GitHub</h3>
-              <p style="font-size: 0.85rem; color: var(--color-muted);">Version control & collaboration</p>
+              <h3>Git &amp; GitHub</h3>
+              <p style="font-size: 0.85rem; color: var(--color-muted);">Version control &amp; collaboration</p>
             </div>
           </div>
         </div>
@@ -194,7 +199,7 @@
       <div class="container">
         <div class="section-header">
           <span class="section-tag">Journey</span>
-          <h2 class="section-title">Experience & Training</h2>
+          <h2 class="section-title">Experience &amp; Training</h2>
           <p class="section-desc">Practical coursework, learning programs, and collaborative project involvement.</p>
         </div>
 
@@ -203,7 +208,7 @@
           <div class="timeline-item">
             <div class="timeline-dot"></div>
             <div class="timeline-date">Code the Future — Web Developer Track</div>
-            <h3 class="timeline-title">HTML & CSS Developer Training</h3>
+            <h3 class="timeline-title">HTML &amp; CSS Developer Training</h3>
             <p class="timeline-subtitle">Web Development Track</p>
             <div class="timeline-body">
               <p>Completed intensive web development coursework focusing on modern web standards and design implementation.</p>
@@ -218,8 +223,8 @@
           <!-- Timeline Item 2 -->
           <div class="timeline-item">
             <div class="timeline-dot"></div>
-            <div class="timeline-date">Python & App Exploration</div>
-            <h3 class="timeline-title">Python Learning & Mobile App Contribution</h3>
+            <div class="timeline-date">Python &amp; App Exploration</div>
+            <h3 class="timeline-title">Python Learning &amp; Mobile App Contribution</h3>
             <p class="timeline-subtitle">Collaborative Team Project</p>
             <div class="timeline-body">
               <p>Expanded coding skills into Python scripting while participating in practical app development workflows.</p>
@@ -270,7 +275,7 @@
               <span class="faq-icon">+</span>
             </button>
             <div class="faq-answer">
-              <p>I am currently a 10th Grade student at Bright Future School in Nepal, balancing my academic studies with web development and computer science learning.</p>
+              <p>I am currently a 12th Grade student at Sainik Awasiya Mahavidyalaya in Bhaktapur, Nepal, balancing my academic studies with web development and computer science learning.</p>
             </div>
           </div>
 
@@ -302,7 +307,7 @@
       <div class="container">
         <div class="section-header">
           <span class="section-tag">Reach Out</span>
-          <h2 class="section-title">Contact & Location</h2>
+          <h2 class="section-title">Contact &amp; Location</h2>
           <p class="section-desc">Send me a message or find school and meeting directions below.</p>
         </div>
 
@@ -310,7 +315,7 @@
           <!-- Left Column: Contact Form -->
           <div>
             <div class="response-promise">
-              <span>⚡ Response Promise: I usually reply within 24 hours</span>
+              <span>Response Promise: I usually reply within 24 hours</span>
             </div>
 
             <form class="contact-form" id="contactForm">
@@ -337,40 +342,33 @@
           <div>
             <div class="contact-info-list">
               <div class="contact-info-item">
-                <div class="contact-icon-box">✉️</div>
-                <div>
-                  <span>Email Address</span>
-                  <a href="mailto:biplabbasnet07@gmail.com">biplabbasnet07@gmail.com</a>
-                </div>
+                <span>Email Address</span>
+                <a href="mailto:biplabbasnet07@gmail.com">biplabbasnet07@gmail.com</a>
               </div>
 
               <div class="contact-info-item">
-                <div class="contact-icon-box">📞</div>
-                <div>
-                  <span>Phone Number</span>
-                  <a href="tel:9818539127">9818539127</a>
-                </div>
+                <span>Phone Number</span>
+                <a href="tel:9818539127">9818539127</a>
               </div>
             </div>
 
-            <!-- Map Card (Editable Location Marker) -->
+            <!-- Map Card -->
             <div class="map-card">
               <div class="map-card-header">
-                <h4 style="font-size: 1.05rem;">Bright Future School Location</h4>
-                <span class="map-badge">Easily Editable Map</span>
+                <h4 style="font-size: 1.05rem;">Sainik Awasiya Mahavidyalaya Location</h4>
+                <span class="map-badge">Location Map</span>
               </div>
 
               <div class="map-container">
-                <!-- OpenStreetMap Embedded Map placeholder for Bright Future School / Bhaktapur -->
                 <iframe 
-                  title="Bright Future School Location Map"
-                  src="https://www.openstreetmap.org/export/embed.html?bbox=85.3500%2C27.6600%2C85.4000%2C27.7000&amp;layer=mapnik&amp;marker=27.6775%2C85.3725" 
-                  aria-label="Map showing Bright Future School location">
+                  title="Sainik Awasiya Mahavidyalaya Location Map"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=85.3900%2C27.6650%2C85.4300%2C27.6950&amp;layer=mapnik&amp;marker=27.6780%2C85.4120" 
+                  aria-label="Map showing Sainik Awasiya Mahavidyalaya location in Bhaktapur">
                 </iframe>
               </div>
 
               <div class="map-directions">
-                <p><strong>Directions:</strong> Located near Sanothimi, Bhaktapur. Easily accessible via local bus routes and main highway connecting Kathmandu and Bhaktapur.</p>
+                <p><strong>Directions:</strong> Located at Sallaghari, Bhaktapur. Easily accessible via Araniko Highway and local transportation routes in Bhaktapur.</p>
               </div>
             </div>
           </div>
@@ -387,7 +385,7 @@
           <a href="index.html" class="logo" style="margin-bottom: 0.75rem;">
             EU Youth Fest <span class="logo-dot"></span>
           </a>
-          <p style="font-size: 0.95rem; color: var(--color-muted);">Biplab Basnet — Aspiring back-end developer and 10th Grade student built for the EU Youth Fest Hackathon.</p>
+          <p style="font-size: 0.95rem; color: var(--color-muted);">Biplab Basnet — Aspiring back-end developer and 12th Grade student at Sainik Awasiya Mahavidyalaya built for the EU Youth Fest Hackathon.</p>
         </div>
 
         <div class="footer-col">
@@ -402,7 +400,7 @@
         </div>
 
         <div class="footer-col">
-          <h4>Legal & Pages</h4>
+          <h4>Legal &amp; Pages</h4>
           <ul class="footer-links">
             <li><a href="privacy.html">Privacy Policy</a></li>
             <li><a href="thank-you.html">Thank You Page</a></li>
@@ -412,8 +410,8 @@
       </div>
 
       <div class="footer-bottom">
-        <p>© 2026 Biplab Basnet. All rights reserved.</p>
-        <p>Built with plain HTML, CSS & JavaScript for EU Youth Fest Hackathon.</p>
+        <p>&copy; 2026 Biplab Basnet. All rights reserved.</p>
+        <p>Built with plain HTML, CSS &amp; JavaScript for EU Youth Fest Hackathon.</p>
       </div>
     </div>
   </footer>

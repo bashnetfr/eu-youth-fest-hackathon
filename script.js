@@ -1,6 +1,25 @@
 // EU Youth Fest Hackathon — Interactive Script
 
 document.addEventListener('DOMContentLoaded', () => {
+  // Privacy Policy Acceptance Modal Logic
+  const privacyModal = document.getElementById('privacyModal');
+  const acceptPrivacyBtn = document.getElementById('acceptPrivacyBtn');
+
+  if (privacyModal && acceptPrivacyBtn) {
+    const hasAccepted = localStorage.getItem('privacy_accepted');
+
+    if (!hasAccepted) {
+      privacyModal.classList.add('active');
+      document.body.classList.add('modal-open');
+    }
+
+    acceptPrivacyBtn.addEventListener('click', () => {
+      localStorage.setItem('privacy_accepted', 'true');
+      privacyModal.classList.remove('active');
+      document.body.classList.remove('modal-open');
+    });
+  }
+
   // Mobile Navigation Toggle
   const mobileToggle = document.getElementById('mobileMenuToggle');
   const navLinks = document.getElementById('navLinks');
@@ -51,15 +70,10 @@ document.addEventListener('DOMContentLoaded', () => {
   if (contactForm) {
     contactForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      // Handle client-side submission and redirect to thank-you page
       const name = document.getElementById('name')?.value || '';
-      const email = document.getElementById('email')?.value || '';
-      
-      // Store submission details temporarily in sessionStorage if desired
       sessionStorage.setItem('contact_submitted', 'true');
       sessionStorage.setItem('contact_name', name);
 
-      // Redirect to thank-you.html
       window.location.href = 'thank-you.html';
     });
   }
