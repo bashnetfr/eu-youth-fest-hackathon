@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biplab Basnet — Aspiring Back-End Developer | EU Youth Fest Hackathon</title>
+  <meta name="description" content="Portfolio and About Me landing page for Biplab Basnet, 10th Grade student at Bright Future School and aspiring back-end developer building with HTML, CSS, JavaScript, and Python.">
+  <meta name="author" content="Biplab Basnet">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Biplab Basnet — Aspiring Back-End Developer">
+  <meta property="og:description" content="10th Grade student at Bright Future School exploring web development, Python, and back-end architecture.">
+  
+  <!-- Fonts & Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Site Navigation -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo" aria-label="EU Youth Fest Home">
+        EU Youth Fest <span class="logo-dot"></span>
+      </a>
+
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
+        ☰
+      </button>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#contact" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Get in Touch</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid fade-in-up">
+        <div class="hero-content">
+          <span class="hero-badge">EU Youth Fest Hackathon 2026</span>
+          <h1 class="hero-title">Aspiring Back-End Developer & Web Student</h1>
+          <p class="hero-subtitle">Hi, I'm <strong>Biplab Basnet</strong>. Currently in 10th Grade at Bright Future School, focused on building clean web applications and mastering server-side logic.</p>
+          <p class="hero-bio-preview">I enjoy solving logical problems, working with HTML, CSS, JavaScript, and Python, and collaborating on digital projects.</p>
+          
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Contact Me</a>
+            <a href="#experience" class="btn btn-secondary">Explore Experience</a>
+          </div>
+        </div>
+
+        <!-- Profile Photo / Headshot Drop-In Placeholder -->
+        <div class="hero-avatar">
+          <!-- DROP HEADSHOT HERE: Replace SVG avatar graphic with <img src="headshot.jpg" alt="Biplab Basnet Headshot" class="headshot-img"> -->
+          <div class="avatar-container">
+            <div class="avatar-graphic">
+              <svg width="140" height="140" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Biplab Basnet Profile Avatar Placeholder">
+                <circle cx="50" cy="50" r="48" fill="#EAE5D9" stroke="#2E5339" stroke-width="2"/>
+                <circle cx="50" cy="38" r="18" fill="#2E5339"/>
+                <path d="M22 82C22 66.536 34.536 54 50 54C65.464 54 78 66.536 78 82" fill="#2E5339"/>
+              </svg>
+            </div>
+            <span class="avatar-label">📷 Swap Image Here (`headshot.jpg`)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bio / About Section -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Background</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-desc">A brief introduction into my journey in technology, school, and software development.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>I am a passionate 10th Grade student at <strong>Bright Future School</strong> with a deep interest in back-end programming and computer science.</p>
+            <p>My tech journey began with web development fundamentals through hands-on practice in HTML, CSS, and JavaScript. As I progressed, I discovered my genuine interest lies in what powers websites behind the scenes: server logic, APIs, and data structure.</p>
+            <p>Whether building responsive front-end layouts or learning Python scripts, I bring dedication, curiosity, and a drive to build practical software.</p>
+          </div>
+
+          <div class="quick-facts">
+            <div class="card fact-item">
+              <div class="fact-icon">🎓</div>
+              <div class="fact-content">
+                <h4>Education</h4>
+                <p>10th Grade (Current), Bright Future School</p>
+              </div>
+            </div>
+
+            <div class="card fact-item">
+              <div class="fact-icon">💻</div>
+              <div class="fact-content">
+                <h4>Primary Focus</h4>
+                <p>Back-End Development, Python & Web Fundamentals</p>
+              </div>
+            </div>
+
+            <div class="card fact-item">
+              <div class="fact-icon">📍</div>
+              <div class="fact-content">
+                <h4>Location</h4>
+                <p>Sanothimi, Bhaktapur, Nepal</p>
+              </div>
+            </div>
+
+            <div class="card fact-item">
+              <div class="fact-icon">🎯</div>
+              <div class="fact-content">
+                <h4>Goal</h4>
+                <p>Build scalable back-end systems and join collaborative teams</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Capabilities</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-desc">Technologies and tools I am actively working with and learning daily.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-pill"></div>
+            <div>
+              <h3>HTML5</h3>
+              <p style="font-size: 0.85rem; color: var(--color-muted);">Semantic & accessible layout</p>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-pill"></div>
+            <div>
+              <h3>CSS3</h3>
+              <p style="font-size: 0.85rem; color: var(--color-muted);">Custom styling & flexbox/grid</p>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-pill"></div>
+            <div>
+              <h3>JavaScript</h3>
+              <p style="font-size: 0.85rem; color: var(--color-muted);">DOM manipulation & interactive logic</p>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-pill"></div>
+            <div>
+              <h3>Python</h3>
+              <p style="font-size: 0.85rem; color: var(--color-muted);">Scripting & back-end logic</p>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-pill"></div>
+            <div>
+              <h3>Responsive Design</h3>
+              <p style="font-size: 0.85rem; color: var(--color-muted);">Mobile-first user interfaces</p>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-pill"></div>
+            <div>
+              <h3>Git & GitHub</h3>
+              <p style="font-size: 0.85rem; color: var(--color-muted);">Version control & collaboration</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Journey</span>
+          <h2 class="section-title">Experience & Training</h2>
+          <p class="section-desc">Practical coursework, learning programs, and collaborative project involvement.</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">Code the Future — Web Developer Track</div>
+            <h3 class="timeline-title">HTML & CSS Developer Training</h3>
+            <p class="timeline-subtitle">Web Development Track</p>
+            <div class="timeline-body">
+              <p>Completed intensive web development coursework focusing on modern web standards and design implementation.</p>
+              <ul>
+                <li>Developed responsive, standard-compliant websites using plain HTML5, CSS3, and JavaScript.</li>
+                <li>Collaborated closely with designers to translate wireframes into clean, functioning web pages.</li>
+                <li>Ensured cross-browser compatibility and responsive viewport handling.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">Python & App Exploration</div>
+            <h3 class="timeline-title">Python Learning & Mobile App Contribution</h3>
+            <p class="timeline-subtitle">Collaborative Team Project</p>
+            <div class="timeline-body">
+              <p>Expanded coding skills into Python scripting while participating in practical app development workflows.</p>
+              <ul>
+                <li>Assisted in the development of a mobile application using React Native framework.</li>
+                <li>Participated in team meetings, sprint updates, and contributed ideas for feature improvement.</li>
+                <li>Learned core back-end concepts, data handling, and module structure in Python.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Questions</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-desc">Common questions about my background, current focus, and availability.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item active">
+            <button class="faq-question" aria-expanded="true">
+              <span>What are you currently learning right now?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>I am currently deepening my knowledge of Python and JavaScript, while exploring server side architecture, API structure, and database connections for back-end applications.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Are you open to collaborating on hackathons or student projects?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes, absolutely! I enjoy collaborating with front-end developers, designers, and team members for hackathons like EU Youth Fest and real-world learning projects.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>What school do you attend and what grade are you in?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>I am currently a 10th Grade student at Bright Future School in Nepal, balancing my academic studies with web development and computer science learning.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Why are you specifically interested in back-end development?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>I find problem-solving, algorithms, data management, and back-end logic fascinating. Building the engines that power user interfaces is where I want to grow my career.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>How fast do you respond to messages and inquiries?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>I value clear communication and aim to reply to all emails and inquiries within 24 hours.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Map Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Reach Out</span>
+          <h2 class="section-title">Contact & Location</h2>
+          <p class="section-desc">Send me a message or find school and meeting directions below.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Column: Contact Form -->
+          <div>
+            <div class="response-promise">
+              <span>⚡ Response Promise: I usually reply within 24 hours</span>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" class="form-control" placeholder="Jane Doe" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Your Email Address</label>
+                <input type="email" id="email" class="form-control" placeholder="jane@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" class="form-control" placeholder="Hi Biplab, I'd like to collaborate on..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="align-self: flex-start;">Send Message</button>
+            </form>
+          </div>
+
+          <!-- Right Column: Info & Map -->
+          <div>
+            <div class="contact-info-list">
+              <div class="contact-info-item">
+                <div class="contact-icon-box">✉️</div>
+                <div>
+                  <span>Email Address</span>
+                  <a href="mailto:biplabbasnet07@gmail.com">biplabbasnet07@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-info-item">
+                <div class="contact-icon-box">📞</div>
+                <div>
+                  <span>Phone Number</span>
+                  <a href="tel:9818539127">9818539127</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Map Card (Editable Location Marker) -->
+            <div class="map-card">
+              <div class="map-card-header">
+                <h4 style="font-size: 1.05rem;">Bright Future School Location</h4>
+                <span class="map-badge">Easily Editable Map</span>
+              </div>
+
+              <div class="map-container">
+                <!-- OpenStreetMap Embedded Map placeholder for Bright Future School / Bhaktapur -->
+                <iframe 
+                  title="Bright Future School Location Map"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=85.3500%2C27.6600%2C85.4000%2C27.7000&amp;layer=mapnik&amp;marker=27.6775%2C85.3725" 
+                  aria-label="Map showing Bright Future School location">
+                </iframe>
+              </div>
+
+              <div class="map-directions">
+                <p><strong>Directions:</strong> Located near Sanothimi, Bhaktapur. Easily accessible via local bus routes and main highway connecting Kathmandu and Bhaktapur.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo" style="margin-bottom: 0.75rem;">
+            EU Youth Fest <span class="logo-dot"></span>
+          </a>
+          <p style="font-size: 0.95rem; color: var(--color-muted);">Biplab Basnet — Aspiring back-end developer and 10th Grade student built for the EU Youth Fest Hackathon.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal & Pages</h4>
+          <ul class="footer-links">
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="thank-you.html">Thank You Page</a></li>
+            <li><a href="404.html">Custom 404 Page</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Biplab Basnet. All rights reserved.</p>
+        <p>Built with plain HTML, CSS & JavaScript for EU Youth Fest Hackathon.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
